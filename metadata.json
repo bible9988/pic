@@ -1,0 +1,5 @@
+{
+  "name": "야미's 바나나 ai",
+  "description": "An AI-powered image studio to generate, edit, and enhance images using prompts and reference photos. Features include background removal, quality enhancement, and various artistic styles.",
+  "requestFramePermissions": []
+}
